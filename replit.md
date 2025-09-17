@@ -8,7 +8,7 @@
 Язык интерфейса: русский
 
 ## System Architecture
-- Основной файл: `depreciation_calculator.py`
+- Основной файл: `main.py`
 - Язык программирования: Python 3.11
 - Структура: единый модуль с классом DepreciationCalculator
 - Интерфейс: командная строка с использованием argparse

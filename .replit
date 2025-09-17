@@ -18,9 +18,9 @@ args = "Depreciation Calculator"
 name = "Depreciation Calculator"
 author = "agent"
 
-[[workflows.workflow.tasks]]
-task = "shell.exec"
-args = "python depreciation_calculator.py --cost 100000 --salvage 10000 --life 5 --method all"
-
 [workflows.workflow.metadata]
 outputType = "console"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python main.py --cost 100000 --salvage 10000 --life 5 --method all"

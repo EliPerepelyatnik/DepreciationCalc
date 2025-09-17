@@ -17,7 +17,7 @@ from typing import List, Tuple, Dict
 class DepreciationCalculator:
     """Класс для расчета амортизации основных средств"""
     
-    def __init__(self, cost: float, salvage_value: float, useful_life: int, start_year: int = None):
+    def __init__(self, cost: float, salvage_value: float, useful_life: int, start_year: int | None = None):
         """
         Инициализация калькулятора амортизации
         

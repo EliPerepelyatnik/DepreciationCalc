@@ -1,3 +1,26 @@
 modules = ["python-3.11"]
 [agent]
 expertMode = true
+
+[workflows]
+runButton = "Project"
+
+[[workflows.workflow]]
+name = "Project"
+mode = "parallel"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "workflow.run"
+args = "Depreciation Calculator"
+
+[[workflows.workflow]]
+name = "Depreciation Calculator"
+author = "agent"
+
+[[workflows.workflow.tasks]]
+task = "shell.exec"
+args = "python depreciation_calculator.py --cost 100000 --salvage 10000 --life 5 --method all"
+
+[workflows.workflow.metadata]
+outputType = "console"

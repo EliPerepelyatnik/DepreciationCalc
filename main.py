@@ -30,3 +30,19 @@ for i in range(5):
 
 print('Am_lst_2:', Am_lst_2)
 print('C_ost_lst_2:', C_ost_lst_2)
+
+#Контейнер табличного вывода
+import pandas as pd
+
+Y = range(1, 9)
+
+table1 = list(zip(Y, C_ost_lst, Am_lst))
+table2 = list(zip(Y, C_ost_lst_2, Am_lst_2))
+
+tfame = pd.DataFrame(table1, columns= ['Y', 'C_ost_lst', 'Am_lst'])
+tfame2 = pd.DataFrame(table2, columns= ['Y', 'C_ost_lst_2', 'Am_lst_2'])
+
+print(tfame)
+print(tfame2)
+
+#Контейнер визуализации
